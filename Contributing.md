@@ -6,4 +6,11 @@ We welcome anyone who would like contribute to this project. Here's a quick list
 
 ## A selection of things to work on
 
+ * Refactor `kano_apps` module names: [#47](https://github.com/KanoComputing/kano-apps/issues/47)
+ * Remove the dependency on `kano_updater`: [#48](https://github.com/KanoComputing/kano-apps/issues/48)
+ * Support other desktop space managers [#49](https://github.com/KanoComputing/kano-apps/issues/49)
  * 
+
+## Get in touch
+
+If you have any questions, [don't hesitate to ask](mailto:radek@kano.me). 
