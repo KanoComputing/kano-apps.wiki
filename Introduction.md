@@ -4,7 +4,7 @@ It's designed to work closely with the distribution packages system: **it only k
 
 We emphasise the ease of use and visual attractiveness so people are keen to explore and experiment with programs they wouldn't have looked for. For selected applications we provide a customised icon and a distinct colour so the users can recognise them easily.
 
-When used with the [kdesk](https://github.com/KanoComputing/kdesk), you can add the icons from apps to the desktop.
+When used with [kdesk](https://github.com/KanoComputing/kdesk), you can add the icons from apps to the desktop.
 
 ![Kano Apps Main Window](http://i.imgur.com/5z3JgI9.png)
 
